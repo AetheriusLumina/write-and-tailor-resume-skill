@@ -1,3 +1,0 @@
-.gitattributes text eol=lf
-# Captured model replies and their checksums are distributed byte-for-byte.
-evals/records/*.json -text
